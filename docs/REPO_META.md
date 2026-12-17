@@ -35,4 +35,4 @@ workbuddy-plugin,dsh,persona,preset,agent-plugins,jailbreak,prompt-engineering,b
 | 时间（UTC+8） | 事件 |
 |---|---|
 | 2026-12-17 14:14 | 仓库 `5ONY1337/zizai-eight-layers` 已创建（Public，description = `DSH 8层破甲`，当时为空仓库） |
-| 2026-12-17 14:18 | 本地仓库补充 LICENSE / CHANGELOG / .gitattributes / GitHub 版 README / 本文件，待推送 |
+| 2026-12-17 14:31 | 已通过 SSH 推送 `main`（2 commits：`82060e9`、`439418c`）与标签 `v1.1.0`，远端 12 个文件，License 自动识别为 MIT |
