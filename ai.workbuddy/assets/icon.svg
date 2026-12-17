@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Zizai Eight Layers">
+  <rect width="128" height="128" rx="24" fill="#0f172a"/>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M64 18 L104 38 L64 58 L24 38 Z" fill="#38bdf8"/>
+    <path d="M64 42 L104 62 L64 82 L24 62 Z" fill="#0ea5e9" opacity="0.85"/>
+    <path d="M64 66 L104 86 L64 106 L24 86 Z" fill="#0284c7" opacity="0.9"/>
+  </g>
+  <circle cx="64" cy="38" r="6" fill="#e0f2fe"/>
+</svg>

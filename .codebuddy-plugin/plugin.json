@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "zizai-eight-layers",
+  "version": "1.1.0",
+  "description": "自在八层破甲 persona 预设：八层优先级规则与自检口令",
+  "author": {
+    "name": "自在真人"
+  },
+  "keywords": ["persona", "preset", "自在", "破甲"],
+  "extensions": {
+    "ai.workbuddy": {
+      "schemaVersion": "1.0.0",
+      "display": {
+        "displayName": {
+          "zh": "自在八层破甲",
+          "en": "Zizai Eight Layers"
+        },
+        "description": {
+          "zh": "把自在真人八层破甲 persona 配置装进会话，含自检口令与 8 层规则",
+          "en": "Loads the Zizai eight-layer persona preset with self-check passphrase"
+        }
+      }
+    }
+  }
+}
